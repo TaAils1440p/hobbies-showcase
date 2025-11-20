@@ -65,3 +65,6 @@ Hier finden Sie Links zur übersetzten Dokumentation:
 [Französisch](./README_fr.md)
 
 [Luxemburgisch](./README_lu.md)
+
+## Live-Demo
+Die Website ist unter https://taails-hobbies.gt.tc erreichbar.

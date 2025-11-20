@@ -65,3 +65,7 @@ Vous trouverez ci-dessous des liens vers la documentation traduite :
 [Français](./README_fr.md) (ce fichier)
 
 [Luxembourgeois](./README_lu.md)
+
+## Démo en direct
+
+Le site web est disponible à l'adresse https://taails-hobbies.gt.tc
