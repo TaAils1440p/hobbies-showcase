@@ -1,0 +1,99 @@
+.dropdown {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    z-index: 1000;
+}
+
+.dropbtn {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 18px 24px;
+    font-size: 1.1rem;
+    font-family: var(--font-main);
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(108, 92, 231, 0.35);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.dropbtn:hover {
+    background-color: #5647c9;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(108, 92, 231, 0.45);
+}
+
+.dropbtn:active {
+    transform: translateY(0);
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    min-width: 220px;
+    background: var(--card-bg);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    transform-origin: top right;
+    animation: dropdown-grow 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.2);
+    pointer-events: auto;
+    margin: 0;
+    border: 1px solid var(--border-shadow);
+}
+
+@keyframes dropdown-grow {
+    from {
+        opacity: 0;
+        transform: scale(0.9) translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+.dropdown-content a {
+    color: var(--light-color);
+    padding: 16px 20px;
+    text-decoration: none;
+    display: block;
+    font-family: var(--font-main);
+    font-size: 1rem;
+    transition: all 0.25s ease;
+    border-left: 4px solid transparent;
+}
+
+.dropdown-content a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--primary-color);
+    border-left-color: var(--primary-color);
+    transform: translateX(4px);
+}
+
+.dropdown:hover .dropdown-content,
+.dropdown-content:hover {
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .dropdown {
+        right: 15px;
+        top: 15px;
+    }
+
+    .dropbtn {
+        padding: 14px 20px;
+        font-size: 1rem;
+    }
+
+    .dropdown-content {
+        min-width: 180px;
+    }
+}
